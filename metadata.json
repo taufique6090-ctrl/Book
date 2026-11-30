@@ -1,0 +1,6 @@
+{
+  "name": "Stock & Billing Manager",
+  "description": "Modern bilingual Hindi/English business stock, selling, customer udhaari billing, PDF invoice, and reporting manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
